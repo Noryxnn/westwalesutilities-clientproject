@@ -4,10 +4,15 @@ A Spring Boot web application for managing visitor requests, locations, and chec
 
 ## Demo
 
-### Videos
+### Walkthroughs
 
-- 🎥 [Admin accepting a visit request](docs/media/admin-accept-request.mp4)
-- 🎥 [Visitor receiving their QR code](docs/media/visitor-qr-code.mp4)
+**Admin accepting a visit request**
+
+![Admin accepting a visit request](docs/media/AdminAcceptRequest.gif)
+
+**Visitor receiving their QR code**
+
+![Visitor receiving their QR code](docs/media/VisitorQRCODE.gif)
 
 ### QR Check-in Results
 
