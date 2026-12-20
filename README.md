@@ -2,6 +2,19 @@
 
 A Spring Boot web application for managing visitor requests, locations, and check-ins with QR code functionality and role-based access control.
 
+## Demo
+
+### Videos
+
+- 🎥 [Admin accepting a visit request](docs/media/admin-accept-request.mp4)
+- 🎥 [Visitor receiving their QR code](docs/media/visitor-qr-code.mp4)
+
+### QR Check-in Results
+
+| Access Granted | Access Denied |
+|:---:|:---:|
+| ![Access Granted](docs/media/access-granted.jpg) | ![Access Denied](docs/media/access-denied.jpeg) |
+
 ## Features
 
 - **User Management**: Registration and authentication with role-based access (Admin, Staff, Visitor)
